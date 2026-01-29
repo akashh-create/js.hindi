@@ -1,2 +1,2 @@
 # js.hindi
-A code repo foer javascript series.
+A code repo for javascript series.
